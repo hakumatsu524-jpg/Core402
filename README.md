@@ -2,6 +2,8 @@
 
 A fully decentralized peer-to-peer trading marketplace built with the x402 payment protocol, enabling seamless USDC payments on Base network with user-to-user trading capabilities.
 
+FRwtHSx1Cov1HyU2KM7992otZNFq58Htxb1nrqgpump
+
 ## Features
 
 - 🔐 **x402 Protocol Integration** - Native support for HTTP 402 Payment Required
